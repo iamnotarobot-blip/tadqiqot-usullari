@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__NUM__-mavzu · Test va amaliy keys</title>
+<meta name="description" content="Tadqiqot usullari va könikmalari: Yakuniy diagnostika: uç darajali diagnostik test">
+<style>
+:root{--navy:#0F2A44;--gold:#C9A227;--ink:#1F2937;--muted:#4B5563;--line:#D7DEE7;--soft:#F3F6FA;--bg:#FFFFFF;
+--l1:#0E7A54;--l1s:#E7F6EF;--l2:#B45309;--l2s:#FDF3E3;--l3:#9D174D;--l3s:#FBEAF1;--ok:#0E7A54;--oks:#E7F6EF;--no:#B91C1C;--nos:#FDECEC;--card:#FFFFFF}
+@media (prefers-color-scheme:dark){:root{--ink:#E5E7EB;--muted:#AEB6C2;--line:#2F3B4B;--soft:#172231;--bg:#0E1622;--card:#131D2B;
+--l1s:#0F2A22;--l2s:#2C2112;--l3s:#2C1420;--oks:#0F2A22;--nos:#2F1616}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px 48px}
+header{background:var(--navy);color:#fff;padding:18px 16px 16px;border-bottom:4px solid var(--gold)}
+header .in{max-width:760px;margin:0 auto}
+.book{font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.8}
+.num{display:inline-block;background:var(--gold);color:var(--navy);font-weight:800;border-radius:6px;padding:2px 10px;margin:8px 0 6px;font-size:14px}
+h1{font-size:20px;line-height:1.3;margin:0}
+nav.tabs{display:flex;gap:8px;margin:16px 0}
+nav.tabs button{flex:1;padding:11px 8px;border:1.5px solid var(--navy);background:var(--card);color:var(--ink);border-radius:10px;font-weight:700;font-size:15px;cursor:pointer}
+@media (prefers-color-scheme:dark){nav.tabs button{border-color:#4A6A8C}}
+nav.tabs button.on{background:var(--navy);color:#fff}
+.info{background:var(--soft);border-radius:10px;padding:12px 14px;font-size:14.5px;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.badge{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:2px 9px}
+.b1{background:var(--l1s);color:var(--l1)}.b2{background:var(--l2s);color:var(--l2)}.b3{background:var(--l3s);color:var(--l3)}
+.prog{height:8px;background:var(--soft);border-radius:99px;margin:14px 0 4px;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--gold);transition:width .3s}
+.progt{font-size:13px;color:var(--muted)}
+.q{border:1px solid var(--line);border-radius:12px;padding:14px;margin:14px 0;background:var(--card)}
+.qh{display:flex;gap:8px;align-items:center;margin-bottom:6px;font-size:13px;color:var(--muted)}
+.qt{font-weight:650;margin:0 0 10px}
+.opt{display:block;width:100%;text-align:left;padding:11px 12px;margin:7px 0;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--navy)}
+.opt:disabled{cursor:default}
+.opt.ok{border-color:var(--ok);background:var(--oks)}
+.opt.no{border-color:var(--no);background:var(--nos)}
+.exp{display:none;margin-top:8px;padding:10px 12px;border-radius:10px;background:var(--soft);font-size:14.5px}
+.exp b{display:block;margin-bottom:2px}
+.res{display:none;border:2px solid var(--gold);border-radius:14px;padding:16px;margin:18px 0;background:var(--card)}
+.res h2{margin:0 0 8px;font-size:19px;color:var(--navy)}
+@media (prefers-color-scheme:dark){.res h2{color:var(--gold)}}
+.row{display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-bottom:1px solid var(--line);font-size:15px}
+.lvl{margin-top:12px;padding:12px;border-radius:10px;font-weight:600}
+.btn{display:inline-block;margin-top:12px;padding:11px 16px;border-radius:10px;border:0;background:var(--navy);color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.case h2{font-size:18px;margin:16px 0 8px;color:var(--navy)}
+@media (prefers-color-scheme:dark){.case h2{color:var(--gold)}}
+.sit{border-left:5px solid var(--gold);background:var(--soft);padding:12px 14px;border-radius:0 10px 10px 0}
+.task{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:12px 0;background:var(--card)}
+.task .badge{margin-bottom:6px}
+details{margin-top:14px;border:1px dashed var(--line);border-radius:10px;padding:10px 14px}
+summary{cursor:pointer;font-weight:700}
+footer{margin-top:28px;font-size:13px;color:var(--muted);text-align:center}
+footer a{color:inherit}
+.hide{display:none}
+</style>
+</head>
+<body>
+<header><div class="in">
+<div class="book">Tadqiqot usullari va könikmalari · Öquv qöllanma</div>
+<div class="num">YAKUNIY DIAGNOSTIKA</div>
+<h1 id="ttl"></h1>
+</div></header>
+<div class="wrap">
+
+<section id="s1">
+<div class="info">Test 15 ta savoldan iborat. Har bir savolga bitta javob belgilang — töğri javob va izoh darhol körinadi. Savollar uç darajada:
+<div class="legend"><span class="badge b1">1-daraja · reproduktiv</span><span class="badge b2">2-daraja · produktiv</span><span class="badge b3">3-daraja · ijodiy-tadqiqotçilik</span></div></div>
+<div class="prog"><i id="pb"></i></div><div class="progt" id="pt"></div>
+<div id="qs"></div>
+<div class="res" id="res"></div>
+</section>
+
+
+<footer>“Tadqiqot usullari va könikmalari” öquv qöllanmasi · <a href="index.html">Barça mavzular</a></footer>
+</div>
+<script>
+const D = {"title": "Yakuniy diagnostika", "label": "YAKUNIY DIAGNOSTIKA", "q": [[1, "Tadqiqot usuli va tadqiqot könikmasi qanday farqlanadi?", ["Usul — vosita, könikma — uni aniq vaziyatda töğri qöllay oliş", "Ular bir xil tuşunça", "Usul — nazariya, könikma — fan tarixi", "Könikma faqat statistikaga tegişli"], "Usulni biliş yetarli emas: uni vaziyatga mos tanlab, töğri qöllaş könikmadir."], [1, "Qaysi usul sifatiy usulga kiradi?", ["Yarim tuzilgan çuqur intervyu", "1 000 kişilik standart sörov", "Regressiya tahlili", "Rasmiy statistika böyiça indeks hisoblaş"], "Sifatiy usullar kam sonli qatnaşuvçidan çuqur, matnli ma’lumot oladi."], [1, "Tadqiqot obyekti va predmeti qanday farqlanadi?", ["Obyekt — örganiladigan hodisa yoki tizim, predmet — uning örganiladigan tomoni", "Ular bir xil tuşunça", "Predmet — tadqiqotçi, obyekt — rahbar", "Obyekt — gipoteza, predmet — xulosa"], "Masalan, obyekt — kiçik biznes, predmet — uning kreditga murojaat qiliş omillari."], [1, "Likert şkalasi qanday tuzilgan?", ["Fikrga qöşiliş darajasini odatda 5 yoki 7 ballik tartibli javoblar bilan ölçaydi", "Faqat “ha” yoki “yöq” javobidan iborat", "Faqat oçiq savollardan iborat", "Faqat daromad miqdorini söraydi"], "Likert bandlari “mutlaqo qöşilmayman”dan “mutlaqo qöşilaman”gaça bölgan şkalada baholanadi."], [1, "Reprezentativ tanlama nimani anglatadi?", ["Tanlama tarkibi boş töplam tuzilişini töğri aks ettiradi", "Tanlama juda katta böladi", "Tanlamaga faqat taniş odamlar kiradi", "Tanlama faqat bitta guruhdan olinadi"], "Reprezentativlik tanlama hajmidan köra tanlaş usuliga köproq boğliq."], [1, "IMRaD tuzilişi nimani bildiradi?", ["Kiriş, usullar, natijalar va muhokama", "Iqtibos, monografiya, referat va dissertatsiya", "Indeks, model, regressiya va diagramma", "Intervyu, kuzatuv, sörov va test"], "IMRaD — ilmiy maqolaning xalqaro standart tuzilişi."], [2, "Qaysi gipoteza töğri yozilgan?", ["Xodimlarga moslaşuvçan iş vaqti berilsa, ularning işdan ketiş darajasi pasayadi", "Xodimlar korxona uçun muhim", "Iş vaqti haqida örganamiz", "Korxona yaxşi işlaşi kerak"], "Gipotezada özgaruvçilar va kutilgan boğliqlik yönalişi aniq körsatiladi va uni tekşiriş mumkin böladi."], [2, "Adabiyotlar tahlilidagi qaysi holat eng katta kamçilik?", ["Manbalar mualliflar böyiça birma-bir sanab ötilgan, umumiy xulosa va böşliq körsatilmagan", "Manbalar ğoyalar böyiça guruhlangan", "Oxirgi 5 yildagi maqolalar işlatilgan", "Har bir fikrga havola berilgan"], "Adabiyotlar tahlili sintez bölişi va tadqiqot böşliğini körsatişi kerak."], [2, "Sörovnomadagi “Bizning ajoyib xizmatimizni qanday baholaysiz?” savolining xatosi nima?", ["Savol javobni yönaltiradi (ijobiy baho kutadi)", "Savol juda uzun", "Savolda raqam yöq", "Savol yopiq turda"], "Savol betaraf bölişi kerak: baholovçi sözlar javobga ta’sir qiladi."], [2, "Anketalarning 12 tasida yoş “0” yoki “250” deb kiritilgan. Ma’lumotlarga işlov berişning qaysi bosqiçida bu tuzatiladi?", ["Tozalaş (mumkin bölmagan qiymatlarni aniqlaş)", "Kodlaş", "Tabulyatsiya", "Hisobot yoziş"], "Tozalaş bosqiçida xato, böş va mumkin bölmagan qiymatlar topiladi va tuzatiladi."], [2, "Ikki guruh örtaçalari t-test bilan soliştirilib, p = 0,03 olindi (α = 0,05). Qaysi talqin töğri?", ["Farq statistik ahamiyatli, nol gipoteza rad etiladi", "Guruhlar örtasidagi farq 3% ga teng", "Nol gipoteza qabul qilinadi, farq yöq", "Natija 97% xato"], "p ≤ α bölsa, nol gipoteza rad etiladi; p farqning kattaligini emas, uning tasodifiy böliş ehtimolini bildiradi."], [2, "Ustunli diagrammada öq 90 dan boşlangan va 92 bilan 95 örtasidagi farq bir neça baravar katta körinmoqda. Bu qanday xato?", ["Öq noldan boşlanmagani sababli farq börttirilgan", "Ranglar notöğri tanlangan", "Diagrammada sarlavha yöq", "Ustunlar juda keng"], "Ustunli diagrammada öq noldan boşlanişi kerak, aks holda vizual farq buziladi."], [3, "Kompaniya yangi KPI tizimini faqat bitta filialda sinamoqçi. Ta’sirni işonçli baholaş uçun qaysi yondaşuv eng töğri?", ["Öxşaş filialni nazorat sifatida tanlab, ikkalasida joriy etişdan oldin va keyin körsatkiçlarni soliştiriş", "Faqat sinov filialida keyingi oy natijasini köriş", "Filial rahbaridan fikr söraş", "Boşqa davlat tajribasini köçiriş"], "Kvazi-eksperimentda nazorat filiali va oldingi–keyingi ölçov umumiy tendensiyani tizim ta’siridan ajratişga yordam beradi."], [3, "Bank kiçik biznesning kreditga ehtiyoji uluşini 95% işonç va ±5% xatolik bilan baholamoqçi; boş töplam juda katta. Taxminan neçta korxona söralişi kerak?", ["Taxminan 385 ta", "Taxminan 50 ta", "Taxminan 100 ta", "Barça korxonalar"], "Uluşni baholaşda p = 0,5 deb olinsa, n ≈ 1,96² · 0,25 / 0,05² ≈ 385."], [3, "20 ta intervyuning 9 tasida “rahbar munosabati” mavzusi uçradi. Hisobotda buni qanday töğri yoziş kerak?", ["“Rahbar munosabati” 20 ta intervyuning 9 tasida asosiy mavzu sifatida ajralib çiqdi; natija barça xodimlarga umumlaştirilmaydi", "45% xodim rahbardan norozi", "Köpçilik xodimlar rahbardan norozi", "Rahbar munosabati — işdan ketişning yagona sababi"], "Sifatiy natijaning çastotasini körsatiş mumkin, lekin tanlama reprezentativ bölmagani uçun u foizda umumlaştirilmaydi."]], "kind": "y"};
+const LV = {1:["1-daraja","reproduktiv","b1"],2:["2-daraja","produktiv","b2"],3:["3-daraja","ijodiy-tadqiqotçilik","b3"]};
+let ans = {};
+document.getElementById("ttl").textContent = D.title;
+function tab(n){ return;  for (const k of [1,2]){ document.getElementById("s"+k).classList.toggle("hide", k!==n); document.getElementById("tb"+k).classList.toggle("on", k===n);} window.scrollTo(0,0); }
+function shuffle(a){ a=a.slice(); for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]];} return a; }
+function esc(s){ return s.replace(/[&<>]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[c])); }
+function render(){
+  ans = {}; const box = document.getElementById("qs"); box.innerHTML = "";
+  document.getElementById("res").style.display = "none";
+  D.q.forEach((q, i) => {
+    const [lv, text, opts, exp] = q;
+    const order = shuffle(opts.map((o, k) => [o, k===0]));
+    const d = document.createElement("div"); d.className = "q";
+    d.innerHTML = `<div class="qh"><b>${i+1}-savol</b><span class="badge ${LV[lv][2]}">${LV[lv][0]}</span></div><p class="qt">${esc(text)}</p>`;
+    order.forEach(([o, ok]) => {
+      const b = document.createElement("button"); b.className = "opt"; b.textContent = o; b.dataset.ok = ok ? "1" : "";
+      b.onclick = () => pick(i, d, b, ok, lv);
+      d.appendChild(b);
+    });
+    const e = document.createElement("div"); e.className = "exp"; e.innerHTML = `<b></b>${esc(exp)}`; d.appendChild(e);
+    box.appendChild(d);
+  });
+  prog();
+}
+function pick(i, d, b, ok, lv){
+  if (ans[i] !== undefined) return;
+  ans[i] = {ok, lv};
+  d.querySelectorAll(".opt").forEach(x => { x.disabled = true; if (x.dataset.ok) x.classList.add("ok"); });
+  if (!ok) b.classList.add("no");
+  const e = d.querySelector(".exp"); e.style.display = "block";
+  e.querySelector("b").textContent = ok ? "Töğri!" : "Notöğri. Töğri javob yaşil rangda belgilandi.";
+  e.querySelector("b").style.color = ok ? "var(--ok)" : "var(--no)";
+  prog();
+  if (Object.keys(ans).length === D.q.length) result();
+}
+function prog(){
+  const n = Object.keys(ans).length, t = D.q.length;
+  document.getElementById("pb").style.width = (100*n/t) + "%";
+  document.getElementById("pt").textContent = `${n} / ${t} ta savolga javob berildi`;
+}
+function result(){
+  const s = {1:[0,0],2:[0,0],3:[0,0]}; let tot = 0;
+  D.q.forEach((q, i) => { s[q[0]][1]++; if (ans[i].ok){ s[q[0]][0]++; tot++; } });
+  const p1 = s[1][0]/s[1][1], p2 = s[2][0]/s[2][1], p3 = s[3][0]/s[3][1];
+  let lvl, msg, col;
+  const K = D.kind === "k";
+  if (p1 >= .75 && p2 >= .75 && p3 >= .5){ lvl = 3; col = "b3"; msg = K ? "Boşlanğiç darajangiz yuqori. Kurs davomida “Tanqidiy fikrlaş” blokidagi 3-darajali topşiriqlardan boşlang." : "Siz kursni ijodiy-tadqiqotçilik darajasida yakunladingiz."; }
+  else if (p1 >= .75 && p2 >= .5){ lvl = 2; col = "b2"; msg = K ? "Kurs davomida 2-darajali topşiriqlardan boşlang va 3-darajaga ötişga harakat qiling." : "Siz kursni produktiv darajada yakunladingiz."; }
+  else if (p1 >= .5){ lvl = 1; col = "b1"; msg = K ? "Kurs davomida 1-darajali topşiriqlardan boşlang va “Körsatma”lardan foydalaning." : "Siz kursni reproduktiv darajada yakunladingiz."; }
+  else { lvl = 0; col = "b1"; msg = K ? "Kurs boşida öqituvçidan qöşimça maslahat oling va 1-darajali topşiriqlardan boşlang." : "Öqituvçi bilan natijani muhokama qiling."; }
+  msg += K ? " Natija oynasini saqlab (skrinşot) öqituvçiga yuboring." : " Natijani kiriş diagnostikasi natijangiz bilan soliştiring va oynani saqlab (skrinşot) öqituvçiga yuboring.";
+  const r = document.getElementById("res");
+  r.innerHTML = `<h2>Natija: ${tot} / ${D.q.length}</h2>` +
+    [1,2,3].map(k => `<div class="row"><span class="badge ${LV[k][2]}">${LV[k][0]} · ${LV[k][1]}</span><b>${s[k][0]} / ${s[k][1]}</b></div>`).join("") +
+    `<div class="lvl ${col}">${lvl ? "Darajangiz: " + LV[lvl][0] + " (" + LV[lvl][1] + ")" : "Daraja aniqlanmadi"}<br><span style="font-weight:500">${msg}</span></div>` +
+    `<button class="btn" onclick="render();window.scrollTo(0,0)">Testni qayta işlaş</button>` + `<p class="info">${new Date().toLocaleString("uz-UZ")}</p>`;
+  r.style.display = "block"; r.scrollIntoView({behavior:"smooth", block:"start"});
+}
+render();
+</script>
+</body>
+</html>
